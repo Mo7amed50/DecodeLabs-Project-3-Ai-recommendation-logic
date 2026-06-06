@@ -1,0 +1,24 @@
+job_role,skills
+Data Scientist,Python SQL Machine Learning Statistics Data Analysis Pandas NumPy Visualization Jupyter Scikit-learn R Tableau
+ML Engineer,Python TensorFlow PyTorch Machine Learning Deep Learning Neural Networks Model Deployment MLOps Kubernetes Docker
+Backend Developer,Java Python SQL REST APIs Microservices Node.js Spring Django Flask Databases ORM Git
+Frontend Developer,JavaScript HTML CSS React Vue Angular TypeScript UI UX Responsive Web Accessibility
+Full Stack Developer,JavaScript Python React Node.js SQL REST APIs HTML CSS Git Docker MongoDB PostgreSQL
+DevOps Engineer,AWS Docker Kubernetes CI/CD Linux Terraform Ansible Jenkins Bash Monitoring Automation
+Cloud Architect,AWS Azure GCP Cloud Infrastructure IaC Networking Security Kubernetes Terraform Serverless
+Data Engineer,Python SQL Spark Kafka Airflow ETL Data Pipelines Hadoop Big Data PostgreSQL Redshift
+Cybersecurity Analyst,Networking Security Linux Penetration Testing Firewalls SIEM Incident Response Cryptography
+Mobile Developer,Swift Kotlin Java React Native Flutter iOS Android Mobile UI APIs App Store
+Database Administrator,SQL PostgreSQL MySQL Oracle MongoDB Backup Performance Tuning Query Optimization
+Site Reliability Engineer,Linux Python Kubernetes Docker Monitoring Automation Incident Response SLA Bash Prometheus
+AI Research Scientist,Python Mathematics Statistics Deep Learning NLP Computer Vision Research TensorFlow PyTorch
+Game Developer,C++ Unity Unreal 3D Physics Rendering Animation Shader Programming Game Design
+Blockchain Developer,Solidity Ethereum Smart Contracts Web3 Cryptography Decentralized Finance JavaScript
+NLP Engineer,Python NLP Text Mining Transformers BERT GPT Tokenization Sequence Models SpaCy NLTK
+Computer Vision Engineer,Python OpenCV Deep Learning CNN Image Processing Object Detection TensorFlow PyTorch
+QA Engineer,Automation Testing Selenium Cypress Test Plans QA Processes Bug Reporting CI/CD
+Data Analyst,Excel SQL Tableau Power BI Visualization Reporting Data Cleaning Business Intelligence
+DevSecOps Engineer,Security Automation CI/CD Compliance Container Security Kubernetes SAST DAST Cloud Security
+Embedded Systems Engineer,C C++ Embedded Linux Firmware IoT Microcontrollers RTOS Hardware Debugging
+Analytics Engineer,SQL dbt Data Modeling ETL Analytics Warehouse Snowflake Looker Metrics
+UI/UX Designer,Figma Prototyping User Research Interaction Design Accessibility Visual Design
